@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  display: grid;
+}
+
+nav {
+  display: flex;
+  justify-content: flex-end;
+  margin: auto;
+  background-color: black;
+  position: sticky;
+}
+nav ul {
+  list-style-type: none;
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-size: 18px;
+}
+
+.Hero {
+  height: 620px;
+  background-image: url("food.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.Hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.Hero button {
+  padding: 15px 30px;
+  font-size: 18px;
+  background-color: #ff6347;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.Menu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 40px;
+}
+
+.Menu img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.Menu-Item-2 img {
+  width: 100%;
+  border-radius: 10px;
+  height: 290px;
+}
+
+.Menu-Item-3 img {
+  width: 100%;
+  border-radius: 10px;
+  height: 290px;
+}
+
+.About-Us {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 40px;
+}
+
+.About-Us .image img {
+  width: 100%;
+  border-radius: 10px;
+  height: 450px;
+}
+
+.About-Us .content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+  font-size: 24px;
+}
+
+.Contact {
+  width: 400px;
+  margin: 50px auto;
+}
+
+.Contact h2 {
+  text-align: center;
+}
+
+.Contact label {
+  display: block;
+  margin-top: 10px;
+}
+
+.Contact input,
+.Contact textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+.Contact button {
+  margin-top: 15px;
+  padding: 8px;
+  width: 100%;
+  cursor: pointer;
+}
+
+footer {
+  color: white;
+  text-align: center;
+  padding: 20px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+footer a img {
+  height: 100px;
+  margin-top: 10px;
+}
+
+footer p {
+  background-color: black;
+}
+
+@media only screen and (max-width: 768px) {
+  .Menu {
+    grid-template-columns: 1fr;
+  }
+
+  .About-Us {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .Hero h1 {
+    font-size: 32px;
+  }
+
+  .Hero button {
+    font-size: 16px;
+    padding: 10px 20px;
+  }
+}
